@@ -1,0 +1,14 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# React
+frontend/node_modules/
+frontend/build/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+
